@@ -1,0 +1,23 @@
+{
+  "name": "telegram",
+  "version": "1.0.0",
+  "publisher": "claude-plugins-official",
+  "description": "Telegram Bot API plugin for Claude Code — send messages, fetch updates, and manage chats directly from Claude.",
+  "channel": "plugin:telegram@claude-plugins-official",
+  "mcp": {
+    "server": "telegram_plugin.py",
+    "runtime": "python3"
+  },
+  "tools": [
+    "telegram_get_me",
+    "telegram_send_message",
+    "telegram_get_updates",
+    "telegram_get_chat",
+    "telegram_send_photo",
+    "telegram_delete_message"
+  ],
+  "env": {
+    "required": ["TELEGRAM_BOT_TOKEN"],
+    "optional": ["ANTHROPIC_API_KEY"]
+  }
+}

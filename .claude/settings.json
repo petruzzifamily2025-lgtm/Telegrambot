@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "telegram": {
+      "command": "python3",
+      "args": ["telegram_plugin.py"],
+      "cwd": "/home/user/Telegrambot",
+      "env": {
+        "TELEGRAM_BOT_TOKEN": "${TELEGRAM_BOT_TOKEN}",
+        "ANTHROPIC_API_KEY": "${ANTHROPIC_API_KEY}"
+      }
+    }
+  },
+  "channels": [
+    "plugin:telegram@claude-plugins-official"
+  ]
+}
